@@ -9,4 +9,8 @@ This is a balance robot project developed using an IMU sensor and a PID control 
 - Jumper cables and breadboards
 
 # Project Video
-https://drive.google.com/file/d/1BMdbfLBVH03XaPT3UsrbKrJg59-BPtNS/view?usp=drivesdk
+https://drive.google.com/file/d/1BMdbfLBVH03XaPT3UsrbKrJg59-BPtNS/view?usp=drivesdk  
+
+# Project Report  
+[Balance_Robot.pdf](https://github.com/user-attachments/files/35820576/Balance_Robot.pdf)
+
